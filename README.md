@@ -4,4 +4,4 @@
 
 ![alt text](assets/demo.jpeg)
 
-**[Live Demo](https://ma-eltawel.github.io/book-store)**
+**[Live Demo](https://ma-eltawel.github.io/nike-store)**
